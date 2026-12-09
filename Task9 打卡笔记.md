@@ -201,3 +201,19 @@ History -> Capture -> Memory -> Retrieval -> Agent action -> Task result
 > 课程评价：5 星
 > 笔记链接：见 GitHub 仓库 phucmanh146-dot/easy-data-ai-checkin
 > 证书昵称：韩奕
+
+## 九、问卷填写记录（飞书打卡表单）
+
+- 问卷链接：https://magicyang.feishu.cn/share/base/shrcnrMFdVcimGmPP5gBeyuMJod
+- 微信昵称：韩奕
+- 队名：（留空，选填）
+- 所学课程：Easy Data × AI：构建知识与记忆驱动的 Agent
+- 群号：1群
+- 任务名称：task9
+- 学习心得：见上方打卡文案（约 450 字）
+- 课程评价：5 星
+- 课程反馈：Task9 的课把题目从"能不能上 Agent"改成"该不该上、上了怎么证明有用"。P1 的三维度和三条甜区让人先算数据账；P5 的三层度量把"模型不行"这个万能借口拆开；I8 的五列表与链路检查（Capture / Memory / Retrieval / Agent action / Task result）可以直接当测评模板用。四节课串起来看，D1 到 D4 一直在处理同一件事：把对的信息在对的时候交给模型。
+- 笔记链接：https://github.com/phucmanh146-dot/easy-data-ai-checkin/blob/main/Task9%20%E6%89%93%E5%8D%A1%E7%AC%94%E8%AE%B0.md
+- 证书昵称：韩奕
+
+> 状态：✅ 已于 2026-12-09 提交成功，在"查看提交记录"中可见（韩奕 / task9 这条）。截止 12-12 03:00，本次为按期提交。

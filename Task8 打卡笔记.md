@@ -190,3 +190,19 @@ PowerContext 通过 HTTP / Python Client / MCP 三种方式提供能力，共用
 > 课程评价：5 星
 > 笔记链接：见 GitHub 仓库 phucmanh146-dot/easy-data-ai-checkin
 > 证书昵称：韩奕
+
+## 七、问卷填写记录（飞书打卡表单）
+
+- 问卷链接：https://magicyang.feishu.cn/share/base/shrcnrMFdVcimGmPP5gBeyuMJod
+- 微信昵称：韩奕
+- 队名：（留空，选填）
+- 所学课程：Easy Data × AI：构建知识与记忆驱动的 Agent
+- 群号：1群
+- 任务名称：task8
+- 学习心得：见上方打卡文案（约 420 字）
+- 课程评价：5 星
+- 课程反馈：D4 把"记忆"拆成短期/语义/情景/程序四层，并给出"加记忆只改两处"的接入方式，非常落地；I7 用 Source→Artifact←Trigger 和 PreparedContext 的预算化裁剪，把上下文工程讲成了可验收的工程规范。两节连起来看，能明显感到课程在教"怎么用证据和预算约束 Agent"，而不是堆概念。
+- 笔记链接：https://github.com/phucmanh146-dot/easy-data-ai-checkin/blob/main/Task8%20%E6%89%93%E5%8D%A1%E7%AC%94%E8%AE%B0.md
+- 证书昵称：韩奕
+
+> 状态：✅ 已于 2026-12-09 提交成功，在"查看提交记录"中可见（韩奕 / task8 这条）。本次为超时补交（截止 12-09 03:00）。
